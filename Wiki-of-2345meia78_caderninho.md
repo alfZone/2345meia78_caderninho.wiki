@@ -29,3 +29,7 @@ The pin is saved using a Shared Preference. This solution is not the best way to
 Is need to create an empty "PIN" string in res/values/strings.xml
  
 `<string name="pin" translatable="false"></string>`
+
+# class Contato
+
+This is a class for collect information about a contact. Register name, email, phone, url for photo and address.
