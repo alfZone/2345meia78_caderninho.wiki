@@ -6,6 +6,17 @@ Data is not persistent.
 
 # Composition
 
+This project have 5 activities
+
+1. SplashActivity
+1. LoginActivity
+1. MainActiviy
+1. DetalheActivity
+1. SobreActivity
+1. AlterarActivity
+
+Also include a class Contato
+
 # AlterarActivity
 The purpose of this activity is to change the access pin for the app
 
