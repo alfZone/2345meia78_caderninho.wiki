@@ -2,7 +2,9 @@
 
 The main purpose of this app is to provide a contact book.
 It's my first android project and I present simple solutions.
+The app is multilingual, but it is not a full translation.
 Data is not persistent.
+
 
 # Composition
 
