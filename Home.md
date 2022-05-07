@@ -1,17 +1,17 @@
 Welcome to the 2345meia78_caderninho wiki!
 
-#Introduction
+# Introduction
 
 The main purpose of this app is to provide a contact book.
 It's my first android project and I present simple solutions.
 Data is not persistent.
 
-#Composition
+# Composition
 
-#AlterarActivity
+# AlterarActivity
 The purpose of this activity is to change the access pin for the app
 
-##PIN
+## PIN
 
 To control the access to the app there is a PIN. By default the pin is 1234.
 The pin is saved using a Shared Preference. This solution is not the best way to doit but is a easy way.
