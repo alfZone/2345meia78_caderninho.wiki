@@ -19,6 +19,11 @@ This project have 5 activities
 
 Also include a class Contato
 
+# DetalheActivity
+
+the purpose of this activity is to display all information about a contact. We can edit, delete, create new and call to the phone
+
+
 # AlterarActivity
 The purpose of this activity is to change the access pin for the app
 
